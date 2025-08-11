@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoPointers - Privacy Policy & Terms</title>
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --secondary-color: #5856D6;
+            --text-color: #1D1D1F;
+            --text-secondary: #6E6E73;
+            --background: #FFFFFF;
+            --section-bg: #F2F2F7;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: var(--background);
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            margin-bottom: 40px;
+            border-radius: 12px;
+        }
+        
+        .app-logo {
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 20px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-button {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .nav-button:hover {
+            background: var(--secondary-color);
+            transform: translateY(-2px);
+        }
+        
+        .nav-button.secondary {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .nav-button.secondary:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .content-section {
+            background: var(--section-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            display: none;
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        .content-section h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .content-section h3 {
+            color: var(--text-color);
+            font-size: 1.3rem;
+            margin: 25px 0 15px 0;
+            font-weight: 600;
+        }
+        
+        .content-section p {
+            margin-bottom: 15px;
+            color: var(--text-color);
+        }
+        
+        .content-section ul {
+            margin: 15px 0 15px 20px;
+            color: var(--text-color);
+        }
+        
+        .content-section li {
+            margin-bottom: 8px;
+        }
+        
+        .warning-box {
+            background: #FFF2E5;
+            border-left: 4px solid #FF9500;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .warning-box h4 {
+            color: #FF9500;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .info-box {
+            background: #E3F2FD;
+            border-left: 4px solid var(--primary-color);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .contact-info {
+            background: var(--section-bg);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .date-info {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-secondary);
+            border-top: 1px solid #E5E5EA;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            header {
+                margin-bottom: 30px;
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-button {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="app-logo">₿</div>
+            <h1>CryptoPointers</h1>
+            <p class="subtitle">Your Crypto Learning Journey</p>
+        </header>
+        
+        <!-- Navigation -->
+        <div class="nav-buttons">
+            <button class="nav-button" onclick="showSection('privacy')">Privacy Policy</button>
+            <button class="nav-button secondary" onclick="showSection('terms')">Terms of Service</button>
+        </div>
+        
+        <!-- Privacy Policy Section -->
+        <div id="privacy" class="content-section active">
+            <h2>Privacy Policy</h2>
+            <div class="date-info">
+                <strong>Effective Date:</strong> January 27, 2025<br>
+                <strong>Last Updated:</strong> January 27, 2025
+            </div>
+            
+            <h3>Introduction</h3>
+            <p>CryptoPointers ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+            
+            <h3>Information We Collect</h3>
+            
+            <h4>Information You Provide:</h4>
+            <ul>
+                <li><strong>Email Address:</strong> Used for account authentication and password reset functionality</li>
+                <li><strong>Phone Number:</strong> Optional, used for SMS-based authentication via Twilio</li>
+                <li><strong>User-Generated Content:</strong> Links, notes, and educational content you add to the app</li>
+                <li><strong>Developer Authentication:</strong> Email verification for developer access (if applicable)</li>
+            </ul>
+            
+            <h4>Automatically Collected Information:</h4>
+            <ul>
+                <li><strong>Device Information:</strong> Device model, operating system version, app version</li>
+                <li><strong>Usage Analytics:</strong> App performance metrics, crash reports (anonymized)</li>
+                <li><strong>CloudKit Sync Data:</strong> Educational content and social links (stored in your iCloud account)</li>
+            </ul>
+            
+            <h4>Information We Don't Collect:</h4>
+            <ul>
+                <li><strong>Personal Financial Information:</strong> We do not collect bank account, credit card, or cryptocurrency wallet information</li>
+                <li><strong>Location Data:</strong> We do not track your physical location</li>
+                <li><strong>Contacts:</strong> We do not access your device contacts</li>
+                <li><strong>Biometric Data:</strong> Face ID/Touch ID data stays on your device only</li>
+            </ul>
+            
+            <h3>How We Use Your Information</h3>
+            
+            <h4>Primary Uses:</h4>
+            <ul>
+                <li><strong>App Functionality:</strong> Provide core educational content and social link management</li>
+                <li><strong>Account Management:</strong> User authentication and password reset services</li>
+                <li><strong>Data Synchronization:</strong> Sync your content across devices via iCloud</li>
+                <li><strong>App Improvement:</strong> Analyze usage patterns to enhance user experience</li>
+            </ul>
+            
+            <h4>Communication:</h4>
+            <ul>
+                <li><strong>Service Communications:</strong> Password reset emails, security notifications</li>
+                <li><strong>No Marketing:</strong> We do not send promotional emails or marketing communications</li>
+            </ul>
+            
+            <h3>Data Storage and Security</h3>
+            
+            <div class="info-box">
+                <h4>CloudKit Integration</h4>
+                <p>Your educational content and social links are stored in <strong>your personal iCloud account</strong>. We cannot access your iCloud data - only you control this information. Data is encrypted in transit and at rest using Apple's security standards.</p>
+            </div>
+            
+            <h4>Third-Party Services:</h4>
+            <ul>
+                <li><strong>SendGrid:</strong> Email delivery service for password resets (email addresses only)</li>
+                <li><strong>Twilio:</strong> SMS service for authentication (phone numbers only, if provided)</li>
+                <li><strong>Apple CloudKit:</strong> Data synchronization (uses your iCloud account)</li>
+            </ul>
+            
+            <h4>Security Measures:</h4>
+            <ul>
+                <li>End-to-end encryption for sensitive communications</li>
+                <li>No storage of passwords (authentication handled by secure tokens)</li>
+                <li>Regular security audits and updates</li>
+                <li>Minimal data collection principle</li>
+            </ul>
+            
+            <h3>Your Rights and Choices</h3>
+            
+            <h4>Data Access and Control:</h4>
+            <ul>
+                <li><strong>View Your Data:</strong> Access all your data through the app's developer tools</li>
+                <li><strong>Delete Your Data:</strong> Remove content and links directly in the app</li>
+                <li><strong>Export Your Data:</strong> Export your content to JSON format</li>
+                <li><strong>Account Deletion:</strong> Contact us to delete your account and associated data</li>
+            </ul>
+            
+            <h4>Privacy Controls:</h4>
+            <ul>
+                <li><strong>CloudKit Sync:</strong> You can disable iCloud sync in device settings</li>
+                <li><strong>Biometric Authentication:</strong> You control Face ID/Touch ID usage</li>
+                <li><strong>SMS Authentication:</strong> Phone number is optional and can be removed anytime</li>
+            </ul>
+            
+            <h3>Children's Privacy</h3>
+            <p>CryptoPointers is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us immediately.</p>
+            
+            <h3>International Users</h3>
+            <p>CryptoPointers is available worldwide. By using our app, you consent to the transfer and processing of your information in the United States, where our servers and service providers are located.</p>
+            
+            <h3>Data Retention</h3>
+            <ul>
+                <li><strong>Active Users:</strong> We retain your data as long as your account is active</li>
+                <li><strong>Inactive Accounts:</strong> Data may be deleted after 3 years of inactivity</li>
+                <li><strong>Deleted Accounts:</strong> Data is permanently deleted within 30 days of account deletion</li>
+                <li><strong>Legal Requirements:</strong> Some data may be retained longer if required by law</li>
+            </ul>
+            
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>If you have questions about this Privacy Policy or our data practices:</p>
+                <p><strong>Email:</strong> privacy@cryptopointers.app<br>
+                <strong>Developer:</strong> Jonathan Fiorucci<br>
+                <strong>Response Time:</strong> We respond to privacy inquiries within 48 hours</p>
+            </div>
+        </div>
+        
+        <!-- Terms of Service Section -->
+        <div id="terms" class="content-section">
+            <h2>Terms of Service</h2>
+            <div class="date-info">
+                <strong>Effective Date:</strong> January 27, 2025<br>
+                <strong>Last Updated:</strong> January 27, 2025
+            </div>
+            
+            <h3>Agreement to Terms</h3>
+            <p>By downloading, installing, or using CryptoPointers ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+            
+            <h3>Description of Service</h3>
+            <p>CryptoPointers is an educational mobile application that provides:</p>
+            <ul>
+                <li>Curated cryptocurrency educational content</li>
+                <li>Social media link management and organization</li>
+                <li>Learning resources and community connections</li>
+                <li>Developer tools for content management</li>
+            </ul>
+            
+            <div class="warning-box">
+                <h4>⚠️ IMPORTANT NOTICE</h4>
+                <p><strong>CryptoPointers provides educational content only.</strong> We are not financial advisors, and the App does not provide investment advice.</p>
+            </div>
+            
+            <h3>Educational Content Disclaimer</h3>
+            
+            <h4>No Financial Advice:</h4>
+            <ul>
+                <li>Content is for informational and educational purposes only</li>
+                <li>Not intended as investment, financial, or trading advice</li>
+                <li>Users should conduct their own research before making investment decisions</li>
+                <li>Past performance does not guarantee future results</li>
+                <li>Cryptocurrency investments carry significant risk of loss</li>
+            </ul>
+            
+            <h4>User Responsibility:</h4>
+            <ul>
+                <li>You are solely responsible for your investment decisions</li>
+                <li>Consult with qualified financial professionals before investing</li>
+                <li>Understand the risks associated with cryptocurrency investments</li>
+                <li>Verify all information independently before acting on it</li>
+            </ul>
+            
+            <h3>Acceptable Use</h3>
+            
+            <h4>You May:</h4>
+            <ul>
+                <li>Use the App for personal, educational, and non-commercial purposes</li>
+                <li>Add, organize, and share educational cryptocurrency content</li>
+                <li>Create and manage social media links and resources</li>
+                <li>Export your data for personal use</li>
+                <li>Provide feedback and suggestions for app improvement</li>
+            </ul>
+            
+            <h4>You May Not:</h4>
+            <ul>
+                <li>Use the App for illegal activities or to violate any laws</li>
+                <li>Share content that is false, misleading, or fraudulent</li>
+                <li>Post spam, malicious links, or harmful content</li>
+                <li>Attempt to hack, reverse engineer, or compromise the App</li>
+                <li>Use the App to provide financial advice or investment recommendations</li>
+                <li>Impersonate others or create fake accounts</li>
+                <li>Violate intellectual property rights of others</li>
+            </ul>
+            
+            <div class="warning-box">
+                <h4>⚠️ HIGH-RISK INVESTMENT WARNING</h4>
+                <ul>
+                    <li>Cryptocurrency investments are highly speculative and risky</li>
+                    <li>Prices can be extremely volatile and unpredictable</li>
+                    <li>You may lose some or all of your investment</li>
+                    <li>Regulatory changes may affect cryptocurrency value and legality</li>
+                    <li>Technology risks include hacking, fraud, and technical failures</li>
+                </ul>
+            </div>
+            
+            <h3>Privacy and Data</h3>
+            <ul>
+                <li>We collect minimal data necessary for App functionality</li>
+                <li>Your data is primarily stored in your personal iCloud account</li>
+                <li>We do not sell or share your personal information with third parties</li>
+                <li>See our Privacy Policy for complete details</li>
+            </ul>
+            
+            <h3>Limitation of Liability</h3>
+            <p><strong>Disclaimer:</strong> THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND. WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.</p>
+            
+            <p><strong>Limitation:</strong> IN NO EVENT SHALL WE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF PROFITS OR INVESTMENT LOSSES.</p>
+            
+            <p><strong>Maximum Liability:</strong> Our total liability to you for any claims related to the App shall not exceed the amount you paid for the App (which is currently free).</p>
+            
+            <h3>Changes to Terms</h3>
+            <p>We may update these Terms periodically. Material changes will be communicated through the App. Continued use after changes constitutes acceptance.</p>
+            
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>For questions about these Terms:</p>
+                <p><strong>Email:</strong> legal@cryptopointers.app<br>
+                <strong>Developer:</strong> Jonathan Fiorucci<br>
+                <strong>Response Time:</strong> We respond to legal inquiries within 72 hours</p>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 CryptoPointers. All rights reserved.</p>
+            <p>Your privacy matters to us. We're committed to being transparent about our data practices.</p>
+        </footer>
+    </div>
+    
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.nav-button').forEach(button => {
+                button.classList.remove('active');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Scroll to top of content
+            document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Set default active state
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('.nav-button').classList.add('active');
+        });
+    </script>
+</body>
+</html>
